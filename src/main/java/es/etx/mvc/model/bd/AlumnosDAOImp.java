@@ -10,12 +10,6 @@ public class AlumnosDAOImp implements AlumnosDAO{
     public int insert(Alumno alumno) throws Exception{
         throw new Exception();
     }
-    
-    @Override
-    public Alumno get() throws Exception{
-        throw new Exception();
-    }
-
     @Override
     public List<Alumno> getAll() throws Exception{
         throw new Exception();

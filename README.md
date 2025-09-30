@@ -204,3 +204,9 @@ Con esto creado podemos probar ejemplos de como la clase `MenuViewController` ma
 ```
 
 - Cuando se implemente al completo el MenuViewController se usara el getAll() para obtener la lista de los Alumnos
+
+---
+
+## Notas de cambios
+
+En el modelo había un get() vacio que se me paso borrarlo
